@@ -1,0 +1,1 @@
+Copyright 2026 Michigan Geological Survey | [Website](https://mgs.wmich.edu/) | [GIS Hub Site](https://michigan-geological-survey-hub-wmugeography.hub.arcgis.com/) | [Accessibility](https://mgs.wmich.edu/accessibility-statement/) | [Contact Us](mailto:geos-mgsmaps@wmich.edu)
