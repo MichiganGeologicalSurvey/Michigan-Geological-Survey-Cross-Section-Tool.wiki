@@ -1,7 +1,10 @@
 # Borehole Sticks
 ## Tool Description
+The following tool allows for users to create borehole sticks to their final depth recorded in the log. Please note that the tool will flag wells that do not have a final depth within the specified distance of the cross-section line and the tool will fail if this is not corrected. 
 ## Parameters
 ## Derived Outputs
+A feature class that presents the final borehole stick with the attributes from the borehole points.
+(If not already created) a map view created in the project. It will be labeled the name of the cross-section given by the user.
 
 # Borehole Interval Sticks
 ## Tool Description
